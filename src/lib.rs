@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-as — AppStream software metadata catalog.
 //!
 //! Models the AppStream component database: software components
