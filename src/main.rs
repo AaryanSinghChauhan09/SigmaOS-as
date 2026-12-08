@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-as — AppStream catalog CLI.
 //!
 //! Usage:
