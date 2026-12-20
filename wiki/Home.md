@@ -1,6 +1,6 @@
 # SigmaOS-as
 
-No GitHub description is set; component scope remains unclassified.
+Models the AppStream component database: software components (desktop apps, runtimes, addons, fonts) with ids, names, summaries, categories, icons, launch commands, versions, licenses. Supports search, category browsing, and cache export — the metadata layer a software center / launcher queries. JSON persistence.
 
 ## Overview
 
