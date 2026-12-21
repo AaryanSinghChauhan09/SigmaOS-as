@@ -4,7 +4,7 @@ Models the AppStream component database: software components (desktop apps, runt
 
 ## Overview
 
-`SigmaOS-as` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-as` — Models the AppStream component database: software components (desktop apps, runtimes, addons, fonts) with ids, names, summaries, categories, icons, launch commands, versions, licenses. Supports search, category browsing, and cache export — the metadata layer a software center / launcher queries. JSON persistence. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
