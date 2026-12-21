@@ -7,7 +7,7 @@ description = "Models the AppStream component database: software components (des
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-as"]
 depends_on = []
 
 [maturity]
