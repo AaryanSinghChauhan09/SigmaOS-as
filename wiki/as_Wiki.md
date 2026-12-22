@@ -4,7 +4,7 @@ Models the AppStream component database: software components (desktop apps, runt
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-as`
 - **Maturity:** Implemented
 - **Language:** rust
 
