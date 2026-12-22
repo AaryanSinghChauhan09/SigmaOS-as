@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-as
 - **Description:** Models the AppStream component database: software components (desktop apps, runtimes, addons, fonts) with ids, names, summaries, categories, icons, launch commands, versions, licenses. Supports search, category browsing, and cache export — the metadata layer a software center / launcher queries. JSON persistence
-- **Implementation:** Rust — 3 source file(s), ~807 LOC + 1 shell script(s), ~77 LOC
+- **Implementation:** Rust — 3 source file(s), ~807 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** chore: sync Cargo.toml description from component manifest (2026-12-22)
+- **Last commit:** fix: define root before repo_of so check resolves deps under set -u (2026-12-22)
 - **Working tree:** clean
 
 ## Connection status
